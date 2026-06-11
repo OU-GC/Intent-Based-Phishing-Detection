@@ -1,0 +1,10 @@
+{
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "temperature": 0.8,
+  "dry_run": false,
+  "n_phishing": 300,
+  "n_benign": 300,
+  "n_empty_fallback": 0,
+  "avg_body_chars_original": 1456.5,
+  "avg_body_chars_paraphrased": 960.8
+}

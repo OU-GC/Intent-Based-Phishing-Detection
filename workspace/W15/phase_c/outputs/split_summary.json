@@ -1,0 +1,26 @@
+{
+  "seed": 20250530,
+  "source_total": 6197,
+  "params": {
+    "test_per_class": 300,
+    "val_per_class": 100,
+    "train_per_class": 2100
+  },
+  "partitions": {
+    "train": {
+      "phishing": 2100,
+      "benign": 2100,
+      "total": 4200
+    },
+    "val": {
+      "phishing": 100,
+      "benign": 100,
+      "total": 200
+    },
+    "test": {
+      "phishing": 300,
+      "benign": 300,
+      "total": 600
+    }
+  }
+}

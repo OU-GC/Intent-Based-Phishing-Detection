@@ -1,0 +1,60 @@
+{
+  "n_by_class": {
+    "phishing": 3697,
+    "benign": 2500
+  },
+  "flags": {
+    "url_homoglyph_idn": {
+      "phishing": 0.0,
+      "benign": 0.0
+    },
+    "url_lookalike_brand": {
+      "phishing": 3.0,
+      "benign": 4.0
+    },
+    "url_ip_host": {
+      "phishing": 0.6,
+      "benign": 0.0
+    },
+    "url_userinfo_at": {
+      "phishing": 0.0,
+      "benign": 0.0
+    },
+    "url_deep_subdomain": {
+      "phishing": 7.0,
+      "benign": 8.2
+    },
+    "url_shortener": {
+      "phishing": 0.0,
+      "benign": 0.0
+    },
+    "url_risky_tld": {
+      "phishing": 0.1,
+      "benign": 0.0
+    },
+    "sender_freemail": {
+      "phishing": 1.0,
+      "benign": 3.7
+    },
+    "sender_name_domain_mismatch": {
+      "phishing": 4.2,
+      "benign": 0.0
+    },
+    "sender_auto_localpart": {
+      "phishing": 17.2,
+      "benign": 0.8
+    },
+    "sender_risky_tld": {
+      "phishing": 0.0,
+      "benign": 0.0
+    },
+    "sender_missing": {
+      "phishing": 0.4,
+      "benign": 0.0
+    }
+  },
+  "mean_risk": {
+    "phishing": 2.42,
+    "benign": 0.53
+  }
+}

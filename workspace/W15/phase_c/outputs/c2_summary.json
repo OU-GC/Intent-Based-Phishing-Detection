@@ -1,0 +1,52 @@
+{
+  "params": {
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "max_model_len": 4096,
+    "gpu_mem": 0.85,
+    "temperature": 0.1,
+    "max_tokens": 512,
+    "limit_chars": 1500,
+    "sample": 0,
+    "dry_run": false
+  },
+  "splits": {
+    "train": {
+      "n_total": 4200,
+      "n_parse_ok": 4053,
+      "n_label_match": 3659,
+      "n_kept": 3659,
+      "keep_rate": 0.8712,
+      "teacher_label_accuracy": 0.9028,
+      "fail_reasons": {
+        "conditional_violation": 16,
+        "no_json": 41,
+        "bad_evidence": 87,
+        "bad_intent": 3
+      },
+      "intent_distribution": {
+        "benign": 1818,
+        "credential_theft": 1419,
+        "BEC": 204,
+        "malware": 218
+      }
+    },
+    "val": {
+      "n_total": 200,
+      "n_parse_ok": 193,
+      "n_label_match": 176,
+      "n_kept": 176,
+      "keep_rate": 0.88,
+      "teacher_label_accuracy": 0.9119,
+      "fail_reasons": {
+        "bad_evidence": 4,
+        "no_json": 3
+      },
+      "intent_distribution": {
+        "credential_theft": 67,
+        "benign": 87,
+        "malware": 12,
+        "BEC": 10
+      }
+    }
+  }
+}

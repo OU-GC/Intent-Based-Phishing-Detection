@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Large data artifacts — regenerable from the public corpora via the scripts in this repo
+*.parquet
+*.jsonl
+
+# Model weights & training state — too large for GitHub (adapter ~168 MB, optimizer ~336 MB)
+workspace/W15/phase_c/lora_out/checkpoints/
+*.safetensors
+*.pt
+*.pth
+*.bin
+tokenizer.json

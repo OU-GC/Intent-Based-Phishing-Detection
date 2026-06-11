@@ -1,0 +1,250 @@
+{
+  "zero_shot": {
+    "clean": {
+      "accuracy": 0.855,
+      "precision": 0.8424,
+      "recall": 0.8733,
+      "f1": 0.8576,
+      "tp": 262,
+      "fp": 49,
+      "tn": 251,
+      "fn": 38,
+      "unknown": 0,
+      "n": 600
+    },
+    "typo": {
+      "accuracy": 0.91,
+      "precision": 0.8576,
+      "recall": 0.9833,
+      "f1": 0.9161,
+      "tp": 295,
+      "fp": 49,
+      "tn": 251,
+      "fn": 5,
+      "unknown": 0,
+      "n": 600
+    },
+    "urlobf": {
+      "accuracy": 0.8883,
+      "precision": 0.852,
+      "recall": 0.94,
+      "f1": 0.8938,
+      "tp": 282,
+      "fp": 49,
+      "tn": 251,
+      "fn": 18,
+      "unknown": 0,
+      "n": 600
+    },
+    "paraphrase": {
+      "accuracy": 0.8217,
+      "precision": 0.8316,
+      "recall": 0.8067,
+      "f1": 0.819,
+      "tp": 242,
+      "fp": 49,
+      "tn": 251,
+      "fn": 58,
+      "unknown": 0,
+      "n": 600
+    },
+    "bayesian": {
+      "accuracy": 0.8253,
+      "precision": 0.3143,
+      "recall": 0.6875,
+      "f1": 0.4314,
+      "tp": 22,
+      "fp": 48,
+      "tn": 252,
+      "fn": 10,
+      "unknown": 0,
+      "n": 332
+    }
+  },
+  "fewshot_cot": {
+    "clean": {
+      "accuracy": 0.8683,
+      "precision": 0.8279,
+      "recall": 0.93,
+      "f1": 0.876,
+      "tp": 279,
+      "fp": 58,
+      "tn": 242,
+      "fn": 21,
+      "unknown": 1,
+      "n": 600
+    },
+    "typo": {
+      "accuracy": 0.8967,
+      "precision": 0.8439,
+      "recall": 0.9733,
+      "f1": 0.904,
+      "tp": 292,
+      "fp": 54,
+      "tn": 246,
+      "fn": 8,
+      "unknown": 0,
+      "n": 600
+    },
+    "urlobf": {
+      "accuracy": 0.9,
+      "precision": 0.8448,
+      "recall": 0.98,
+      "f1": 0.9074,
+      "tp": 294,
+      "fp": 54,
+      "tn": 246,
+      "fn": 6,
+      "unknown": 0,
+      "n": 600
+    },
+    "paraphrase": {
+      "accuracy": 0.8567,
+      "precision": 0.8323,
+      "recall": 0.8933,
+      "f1": 0.8617,
+      "tp": 268,
+      "fp": 54,
+      "tn": 246,
+      "fn": 32,
+      "unknown": 2,
+      "n": 600
+    },
+    "bayesian": {
+      "accuracy": 0.8072,
+      "precision": 0.3049,
+      "recall": 0.7812,
+      "f1": 0.4386,
+      "tp": 25,
+      "fp": 57,
+      "tn": 243,
+      "fn": 7,
+      "unknown": 0,
+      "n": 332
+    }
+  },
+  "lora": {
+    "clean": {
+      "accuracy": 0.9983,
+      "precision": 1.0,
+      "recall": 0.9967,
+      "f1": 0.9983,
+      "tp": 299,
+      "fp": 0,
+      "tn": 300,
+      "fn": 1,
+      "unknown": 0,
+      "n": 600
+    },
+    "typo": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 300,
+      "fp": 0,
+      "tn": 300,
+      "fn": 0,
+      "unknown": 0,
+      "n": 600
+    },
+    "urlobf": {
+      "accuracy": 0.9983,
+      "precision": 1.0,
+      "recall": 0.9967,
+      "f1": 0.9983,
+      "tp": 299,
+      "fp": 0,
+      "tn": 300,
+      "fn": 1,
+      "unknown": 0,
+      "n": 600
+    },
+    "paraphrase": {
+      "accuracy": 0.9983,
+      "precision": 1.0,
+      "recall": 0.9967,
+      "f1": 0.9983,
+      "tp": 299,
+      "fp": 0,
+      "tn": 300,
+      "fn": 1,
+      "unknown": 0,
+      "n": 600
+    },
+    "bayesian": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 32,
+      "fp": 0,
+      "tn": 300,
+      "fn": 0,
+      "unknown": 0,
+      "n": 332
+    }
+  },
+  "main": {
+    "clean": {
+      "accuracy": 0.995,
+      "precision": 1.0,
+      "recall": 0.99,
+      "f1": 0.995,
+      "tp": 297,
+      "fp": 0,
+      "tn": 300,
+      "fn": 3,
+      "unknown": 0,
+      "n": 600
+    },
+    "typo": {
+      "accuracy": 0.9983,
+      "precision": 1.0,
+      "recall": 0.9967,
+      "f1": 0.9983,
+      "tp": 299,
+      "fp": 0,
+      "tn": 300,
+      "fn": 1,
+      "unknown": 0,
+      "n": 600
+    },
+    "urlobf": {
+      "accuracy": 0.9967,
+      "precision": 1.0,
+      "recall": 0.9933,
+      "f1": 0.9967,
+      "tp": 298,
+      "fp": 0,
+      "tn": 300,
+      "fn": 2,
+      "unknown": 0,
+      "n": 600
+    },
+    "paraphrase": {
+      "accuracy": 0.9933,
+      "precision": 1.0,
+      "recall": 0.9867,
+      "f1": 0.9933,
+      "tp": 296,
+      "fp": 0,
+      "tn": 300,
+      "fn": 4,
+      "unknown": 0,
+      "n": 600
+    },
+    "bayesian": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 32,
+      "fp": 0,
+      "tn": 300,
+      "fn": 0,
+      "unknown": 0,
+      "n": 332
+    }
+  }
+}

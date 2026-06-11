@@ -1,0 +1,32 @@
+{
+  "rows": [
+    {
+      "name": "Nazario corpus [14]",
+      "phishing": 3697,
+      "benign": 0,
+      "total": 3697,
+      "avg_tokens": 211.1
+    },
+    {
+      "name": "SpamAssassin ham",
+      "phishing": 0,
+      "benign": 2500,
+      "total": 2500,
+      "avg_tokens": 212.0
+    },
+    {
+      "name": "BEC subset (subject-filtered)",
+      "phishing": 84,
+      "benign": 0,
+      "total": 84,
+      "avg_tokens": 339.9
+    },
+    {
+      "name": "Total",
+      "phishing": 3697,
+      "benign": 2500,
+      "total": 6197,
+      "avg_tokens": 211.5
+    }
+  ]
+}

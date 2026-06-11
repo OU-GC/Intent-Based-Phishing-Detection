@@ -1,0 +1,42 @@
+[
+  {
+    "file": "01_phishing.txt",
+    "id": "phishing3_01978",
+    "source": "phishing3",
+    "label": "phishing",
+    "intent_hint": "phishing",
+    "n_tokens": 313,
+    "n_urls": 1,
+    "subject": "Please restore your account access"
+  },
+  {
+    "file": "02_benign.txt",
+    "id": "sa_00627",
+    "source": "spamassassin_easy_ham",
+    "label": "benign",
+    "intent_hint": "benign",
+    "n_tokens": 177,
+    "n_urls": 0,
+    "subject": "Re: [VoID] a new low on the personals tip..."
+  },
+  {
+    "file": "03_borderline.txt",
+    "id": "phishing2_01315",
+    "source": "phishing2",
+    "label": "phishing",
+    "intent_hint": "BEC",
+    "n_tokens": 561,
+    "n_urls": 8,
+    "subject": "A Letter to jnazario from eBay CEO, Meg Whitman"
+  },
+  {
+    "file": "04_malware.txt",
+    "id": "phishing3_00230",
+    "source": "phishing3",
+    "label": "phishing",
+    "intent_hint": "phishing",
+    "n_tokens": 263,
+    "n_urls": 1,
+    "subject": "Fraud ALERT"
+  }
+]

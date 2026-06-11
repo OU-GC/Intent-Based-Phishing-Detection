@@ -1,0 +1,15 @@
+{
+  "n_phishing": 300,
+  "long_words": 250,
+  "threshold": 3.0,
+  "n_flagged": 32,
+  "counts_by_threshold": {
+    "score_ge_1.5": 140,
+    "score_ge_2.0": 82,
+    "score_ge_2.5": 72,
+    "score_ge_3.0": 32,
+    "score_ge_3.5": 0
+  },
+  "median_cue_density_all": 0.0781,
+  "median_cue_density_flagged": 0.0027
+}

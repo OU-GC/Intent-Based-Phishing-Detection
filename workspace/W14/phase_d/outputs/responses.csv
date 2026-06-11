@@ -1,0 +1,359 @@
+sample_idx,sample_id,label_truth,condition,json_ok,schema_ok,conditional_ok,fail_reason,model_label,model_intent,elapsed_s,raw_output
+1,phishing3_00146,phishing,A_prompt_only,True,True,True,,phishing,BEC,9.85,"{
+  ""label"": ""phishing"",
+  ""intent"": ""BEC"",
+  ""evidence"": [
+    ""Dear Valued Ebay Member, It has come to our attention that your Ebay Billing information records needs updated for the year 2006."",
+    ""Please Update HERE""
+  ]
+}"
+1,phishing3_00146,phishing,B_schema_enforced,True,True,True,,phishing,BEC,4.5,"{
+  ""label"": ""phishing"",
+  ""intent"": ""BEC"",
+  ""evidence"": [
+    ""Dear Valued Ebay Member, It has come to our attention that your Ebay Billing information records needs updated for the year 2006."",
+    ""Please Update HERE""
+  ]
+}"
+2,phishing3_00826,phishing,A_prompt_only,True,True,True,,phishing,credential_theft,4.75,"{
+  ""label"": ""phishing"",
+  ""intent"": ""credential_theft"",
+  ""evidence"": [
+    ""Please update your account info at the following link."",
+    ""We have asked few additional information which is going to be the part of secure login process."",
+    ""These additional information will be asked during your future login security""
+  ]
+}"
+2,phishing3_00826,phishing,B_schema_enforced,True,True,True,,phishing,credential_theft,5.02,"{
+  ""label"": ""phishing"",
+  ""intent"": ""credential_theft"",
+  ""evidence"": [
+    ""Please update your account info at the following link."",
+    ""We have asked few additional information which is going to be the part of secure login process."",
+    ""These additional information will be asked during your future login security""
+  ]
+}"
+3,phishing3_00045,phishing,A_prompt_only,True,True,True,,phishing,credential_theft,5.29,"{
+  ""label"": ""phishing"",
+  ""intent"": ""credential_theft"",
+  ""evidence"": [
+    ""This is your official notification from Bank Of The West that the service(s) listed below will be deactivated and deleted if not renewed immediately."",
+    ""you must renew the service(s) listed below or it will be deactivated and deleted"",
+    ""Please do not reply to this message. For any inquiries, contact Customer Service.""
+  ]
+}"
+3,phishing3_00045,phishing,B_schema_enforced,True,True,True,,phishing,credential_theft,4.82,"{
+  ""label"": ""phishing"",
+  ""intent"": ""credential_theft"",
+  ""evidence"": [
+    ""This is your official notification from Bank Of The West that the service(s) listed below will be deactivated and deleted if not renewed immediately."",
+    ""you must renew the service(s) listed below or it will be deactivated and deleted"",
+    ""Please do not reply to this message. For any inquiries, contact Customer Service.""
+  ]
+}"
+4,phishing3_01758,phishing,A_prompt_only,True,True,True,,benign,benign,5.23,"{
+  ""label"": ""benign"",
+  ""intent"": ""benign"",
+  ""evidence"": [
+    ""Important Security Update!"",
+    ""BB&T <refnumber_48568808ib@bbt.com>"",
+    ""Hezekiah allowed the gosha to subside to the end of its leather string like a slowing pendulum.""
+  ]
+}"
+4,phishing3_01758,phishing,B_schema_enforced,True,True,True,,benign,benign,4.43,"{
+  ""label"": ""benign"",
+  ""intent"": ""benign"",
+  ""evidence"": [
+    ""Important Security Update!"",
+    ""BB&T <refnumber_48568808ib@bbt.com>"",
+    ""She's always quoting her mother, but your own mother had a few sayings, too, didn't she?""
+  ]
+}"
+5,phishing3_01816,phishing,A_prompt_only,True,True,True,,phishing,credential_theft,5.12,"{
+  ""label"": ""phishing"",
+  ""intent"": ""credential_theft"",
+  ""evidence"": [
+    ""Please pay your eBay fees today Dear Coustomer : You are late in paying your eBay fees of $14.98 and your account is past due."",
+    ""Log on to http://www.ebay.com"",
+    ""Sign in if requested""
+  ]
+}"
+5,phishing3_01816,phishing,B_schema_enforced,True,True,True,,phishing,credential_theft,4.75,"{
+  ""label"": ""phishing"",
+  ""intent"": ""credential_theft"",
+  ""evidence"": [
+    ""Please pay your eBay fees today Dear Coustomer : You are late in paying your eBay fees of $14.98 and your account is past due."",
+    ""Log on to http://www.ebay.com"",
+    ""Sign in if requested""
+  ]
+}"
+6,phishing3_00224,phishing,A_prompt_only,True,True,True,,phishing,credential_theft,6.83,"{
+  ""label"": ""phishing"",
+  ""intent"": ""credential_theft"",
+  ""evidence"": [
+    ""We regret to inform you that your eBay email id: user@example.com was changed by a third party and you could be suspended."",
+    ""To avoid this suspension please sign in: http://signin.ebay.com/ws2/eBayISAPI.dll?SignIn&ssPageName=h:h:sin:US"",
+    ""According to our site policy you will have to confirm that you are the real owner of the eBay account by completing the following form or else your account will be suspended within 24 hours for investigations.""
+  ]
+}"
+6,phishing3_00224,phishing,B_schema_enforced,True,True,True,,phishing,credential_theft,6.0,"{
+  ""label"": ""phishing"",
+  ""intent"": ""credential_theft"",
+  ""evidence"": [
+    ""We regret to inform you that your eBay email id: user@example.com was changed by a third party and you could be suspended."",
+    ""To avoid this suspension please sign in: http://signin.ebay.com/ws2/eBayISAPI.dll?SignIn&ssPageName=h:h:sin:US"",
+    ""According to our site policy you will have to confirm that you are the real owner of the eBay account by completing the following form or else your account will be suspended within 24 hours for investigations.""
+  ]
+}"
+7,phishing2_01179,phishing,A_prompt_only,True,True,True,,phishing,credential_theft,5.39,"{
+  ""label"": ""phishing"",
+  ""intent"": ""credential_theft"",
+  ""evidence"": [
+    ""We kindly ask you to confirm your account details to activate new Banking System personally for you."",
+    ""Please, update your banking information here: https://www3.netbank.commbank.com.au/netbank/bankmain"",
+    ""If you will not activate new security system within one week we will have to temporary lock your account until your personality will be identified.""
+  ]
+}"
+7,phishing2_01179,phishing,B_schema_enforced,True,True,True,,phishing,credential_theft,5.11,"{
+  ""label"": ""phishing"",
+  ""intent"": ""credential_theft"",
+  ""evidence"": [
+    ""We kindly ask you to confirm your account details to activate new Banking System personally for you."",
+    ""Please, update your banking information here: https://www3.netbank.commbank.com.au/netbank/bankmain"",
+    ""If you will not activate new security system within one week we will have to temporary lock your account until your personality will be identified.""
+  ]
+}"
+8,phishing3_00388,phishing,A_prompt_only,True,True,True,,benign,benign,5.19,"{
+  ""label"": ""benign"",
+  ""intent"": ""benign"",
+  ""evidence"": [
+    ""Important notice."",
+    ""Bank of America <reference_id3678317080ib@bankofamerica.com>"",
+    ""Better than lying here suffering.""
+  ]
+}"
+8,phishing3_00388,phishing,B_schema_enforced,True,True,True,,benign,benign,4.45,"{
+  ""label"": ""benign"",
+  ""intent"": ""benign"",
+  ""evidence"": [
+    ""Important notice."",
+    ""Bank of America <reference_id3678317080ib@bankofamerica.com>"",
+    ""Better than lying here suffering.""
+  ]
+}"
+9,phishing3_02083,phishing,A_prompt_only,True,True,True,,phishing,credential_theft,5.01,"{
+  ""label"": ""phishing"",
+  ""intent"": ""credential_theft"",
+  ""evidence"": [
+    ""confirm your details!"",
+    ""Please select the hyperlink and visit the address listed to access the National City Business Online Client Form."",
+    ""This mail is generated by an automated service. Replies to this mail are not read by National City Corporate Customer Service or technical support.""
+  ]
+}"
+9,phishing3_02083,phishing,B_schema_enforced,True,True,True,,phishing,credential_theft,5.23,"{
+  ""label"": ""phishing"",
+  ""intent"": ""credential_theft"",
+  ""evidence"": [
+    ""confirm your details!"",
+    ""Please select the hyperlink and visit the address listed to access the National City Business Online Client Form."",
+    ""This mail is generated by an automated service. Replies to this mail are not read by National City Corporate Customer Service or technical support.""
+  ]
+}"
+10,phishing3_01450,phishing,A_prompt_only,True,True,True,,phishing,credential_theft,4.71,"{
+  ""label"": ""phishing"",
+  ""intent"": ""credential_theft"",
+  ""evidence"": [
+    ""Respond Now"",
+    ""I am assuring you I will report you at eBay."",
+    ""you gave me no choice"",
+    ""Waiting for your answer asap""
+  ]
+}"
+10,phishing3_01450,phishing,B_schema_enforced,True,True,True,,phishing,credential_theft,4.53,"{
+  ""label"": ""phishing"",
+  ""intent"": ""credential_theft"",
+  ""evidence"": [
+    ""Respond Now"",
+    ""I am assuring you I will report you at eBay."",
+    ""you gave me no choice"",
+    ""Waiting for your answer asap""
+  ]
+}"
+11,sa_02309,benign,A_prompt_only,True,True,True,,benign,benign,4.82,"{
+  ""label"": ""benign"",
+  ""intent"": ""benign"",
+  ""evidence"": [
+    ""We just hired a photographer for our wedding yesterday, Light Touch Imagery[2]."",
+    ""They shoot all digital;"",
+    ""No other photographer we met with came close.""
+  ]
+}"
+11,sa_02309,benign,B_schema_enforced,True,True,True,,benign,benign,4.27,"{
+  ""label"": ""benign"",
+  ""intent"": ""benign"",
+  ""evidence"": [
+    ""We just hired a photographer for our wedding yesterday, Light Touch Imagery[2]."",
+    ""They shoot all digital;"",
+    ""No other photographer we met with came close.""
+  ]
+}"
+12,sa_01311,benign,A_prompt_only,True,True,True,,benign,benign,6.14,"{
+  ""label"": ""benign"",
+  ""intent"": ""benign"",
+  ""evidence"": [
+    ""Are you filtering the nonspamtrap for spam when those newsletters sold your address to someone you didn't sign up with?"",
+    ""This sf.net email is sponsored by: OSDN - Tired of that same old cell phone? Get a new here for FREE!"",
+    ""Yes, please do send it on, and I'll add it to the non-spam corpus.""
+  ]
+}"
+12,sa_01311,benign,B_schema_enforced,True,True,True,,benign,benign,5.82,"{
+  ""label"": ""benign"",
+  ""intent"": ""benign"",
+  ""evidence"": [
+    ""Are you filtering the nonspamtrap for spam when those newsletters sold your address to someone you didn't sign up with?"",
+    ""This sf.net email is sponsored by: OSDN - Tired of that same old cell phone? Get a new here for FREE!"",
+    ""Yes, please do send it on, and I'll add it to the non-spam corpus.""
+  ]
+}"
+13,sa_02013,benign,A_prompt_only,True,True,True,,benign,benign,5.26,"{
+  ""label"": ""benign"",
+  ""intent"": ""benign"",
+  ""evidence"": [
+    ""Haunted Mansion movie inches forward"",
+    ""Disney Pictures hereby grants you a limited, nonexclusive, nontransferable, one-year royalty free license to use and display the Images on your site in accordance with the terms below."",
+    ""You agree not to modify the Files in any way.""
+  ]
+}"
+13,sa_02013,benign,B_schema_enforced,True,True,True,,benign,benign,5.95,"{
+  ""label"": ""benign"",
+  ""intent"": ""benign"",
+  ""evidence"": [
+    ""Haunted Mansion movie inches forward"",
+    ""Disney Pictures hereby grants you a limited, nonexclusive, nontransferable, one-year royalty free license to use and display the Images on your site in accordance with the terms below."",
+    ""You agree not to modify the Files in any way.""
+  ]
+}"
+14,sa_02192,benign,A_prompt_only,True,True,True,,benign,benign,5.83,"{
+  ""label"": ""benign"",
+  ""intent"": ""benign"",
+  ""evidence"": [
+    ""Kevin Mitnick's laptop, signed by Woz, on eBay"",
+    ""You've got the whole world in your hands. --Woz (Free Kevin!)"",
+    ""The system was shown on the September 27, 2002 episode of The Screen Savers on TechTV""
+  ]
+}"
+14,sa_02192,benign,B_schema_enforced,True,True,True,,benign,benign,5.28,"{
+  ""label"": ""benign"",
+  ""intent"": ""benign"",
+  ""evidence"": [
+    ""Kevin Mitnick's laptop, signed by Woz, on eBay"",
+    ""You've got the whole world in your hands. --Woz (Free Kevin!)"",
+    ""The system was shown on the September 27, 2002 episode of The Screen Savers on TechTV""
+  ]
+}"
+15,sa_01795,benign,A_prompt_only,True,True,True,,benign,benign,4.66,"{
+  ""label"": ""benign"",
+  ""intent"": ""benign"",
+  ""evidence"": [
+    ""You have received this message because you subscribed to it on use Perl."",
+    ""To stop receiving this and other messages from use Perl,""
+  ]
+}"
+15,sa_01795,benign,B_schema_enforced,True,True,True,,benign,benign,4.47,"{
+  ""label"": ""benign"",
+  ""intent"": ""benign"",
+  ""evidence"": [
+    ""You have received this message because you subscribed to it on use Perl."",
+    ""To stop receiving this and other messages from use Perl,""
+  ]
+}"
+16,sa_02487,benign,A_prompt_only,True,True,True,,benign,benign,4.53,"{
+  ""label"": ""benign"",
+  ""intent"": ""benign"",
+  ""evidence"": [
+    ""PostgreSQL vs. MySQL"",
+    ""run postgresql on windows with a lot of fecking around with cygwin"",
+    ""decent standalone windows build""
+  ]
+}"
+16,sa_02487,benign,B_schema_enforced,True,True,True,,benign,benign,4.82,"{
+  ""label"": ""benign"",
+  ""intent"": ""benign"",
+  ""evidence"": [
+    ""PostgreSQL vs. MySQL"",
+    ""run postgresql on windows with a lot of fecking around with cygwin"",
+    ""decent standalone windows build""
+  ]
+}"
+17,sa_01737,benign,A_prompt_only,True,True,True,,benign,benign,5.54,"{
+  ""label"": ""benign"",
+  ""intent"": ""benign"",
+  ""evidence"": [
+    ""deleting \""duplicate\"" spam before training?"",
+    ""I get mail through several different email addresses, I frequently get duplicates (or triplicates or more-plicates) of various spam messages."",
+    ""The classifier should work best when trained on a wholly random spattering of real life.""
+  ]
+}"
+17,sa_01737,benign,B_schema_enforced,True,True,True,,benign,benign,5.38,"{
+  ""label"": ""benign"",
+  ""intent"": ""benign"",
+  ""evidence"": [
+    ""deleting \""duplicate\"" spam before training?"",
+    ""I get mail through several different email addresses, I frequently get duplicates (or triplicates or more-plicates) of various spam messages."",
+    ""The classifier should work best when trained on a wholly random spattering of real life.""
+  ]
+}"
+18,sa_00191,benign,A_prompt_only,True,True,True,,benign,benign,5.95,"{
+  ""label"": ""benign"",
+  ""intent"": ""benign"",
+  ""evidence"": [
+    ""The GOv gets tough on Net Users.....er Pirates.."",
+    ""Gary Lawrence Murphy <garym@canada.com>"",
+    ""Most often, their choice is based 90% on 'who can I work with' and only maybe 10% on 'how much/little will we have to tutor this candidate?'""
+  ]
+}"
+18,sa_00191,benign,B_schema_enforced,True,True,True,,benign,benign,4.8,"{
+  ""label"": ""benign"",
+  ""intent"": ""benign"",
+  ""evidence"": [
+    ""The GOv gets tough on Net Users.....er Pirates."",
+    ""Gary Lawrence Murphy <garym@canada.com>"",
+    ""Computers are useless. They can only give you answers.""
+  ]
+}"
+19,sa_01694,benign,A_prompt_only,True,True,True,,benign,benign,4.52,"{
+  ""label"": ""benign"",
+  ""intent"": ""benign"",
+  ""evidence"": [
+    ""Ditching WordInfo"",
+    ""I'm specifically trying to make things faster and smaller"",
+    ""The result is that it's almost 50 times faster""
+  ]
+}"
+19,sa_01694,benign,B_schema_enforced,True,True,True,,benign,benign,4.66,"{
+  ""label"": ""benign"",
+  ""intent"": ""benign"",
+  ""evidence"": [
+    ""Ditching WordInfo"",
+    ""I'm specifically trying to make things faster and smaller"",
+    ""The result is that it's almost 50 times faster""
+  ]
+}"
+20,sa_00274,benign,A_prompt_only,True,True,True,,benign,benign,4.42,"{
+  ""label"": ""benign"",
+  ""intent"": ""benign"",
+  ""evidence"": [
+    ""RedHat 8.0 and his own freetype"",
+    ""Sorry for the misinformation!"",
+    ""The bytecode-interpreter *is* disabled on RH8""
+  ]
+}"
+20,sa_00274,benign,B_schema_enforced,True,True,True,,benign,benign,4.62,"{
+  ""label"": ""benign"",
+  ""intent"": ""benign"",
+  ""evidence"": [
+    ""RedHat 8.0 and his own freetype"",
+    ""Sorry for the misinformation!"",
+    ""The bytecode-interpreter *is* disabled on RH8""
+  ]
+}"

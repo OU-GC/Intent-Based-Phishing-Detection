@@ -1,0 +1,46 @@
+{
+  "A_prompt_only": {
+    "json_parse": [
+      20,
+      20,
+      1.0
+    ],
+    "schema_full": [
+      20,
+      20,
+      1.0
+    ],
+    "conditional": [
+      20,
+      20,
+      1.0
+    ],
+    "label_accuracy_among_schema_ok": [
+      18,
+      20,
+      0.9
+    ]
+  },
+  "B_schema_enforced": {
+    "json_parse": [
+      20,
+      20,
+      1.0
+    ],
+    "schema_full": [
+      20,
+      20,
+      1.0
+    ],
+    "conditional": [
+      20,
+      20,
+      1.0
+    ],
+    "label_accuracy_among_schema_ok": [
+      18,
+      20,
+      0.9
+    ]
+  }
+}

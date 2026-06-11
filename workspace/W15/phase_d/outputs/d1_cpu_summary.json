@@ -1,0 +1,9 @@
+{
+  "seed": 20250531,
+  "typo_frac": 0.15,
+  "n_phishing": 300,
+  "n_benign": 300,
+  "typo_avg_words_changed": 31.9,
+  "url_obf_avg_urls_affected": 1.46,
+  "url_obf_emails_needing_injection": 240
+}

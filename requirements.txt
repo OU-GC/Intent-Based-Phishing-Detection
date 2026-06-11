@@ -1,0 +1,17 @@
+# Base dependencies - CPU only, cross-platform (Windows / macOS / Linux).
+# Covers every stage that does not need a GPU:
+#   data/preprocess.py              corpus -> unified parquet
+#   prefilter/prefilter.py          Hybrid Layer 1 features
+#   evaluation/perturb_cpu.py       typo + URL-obfuscation test sets
+#   evaluation/find_bayesian_poison.py
+#   training/split_dataset.py       train / val / test split
+#   training/draw_training_curve.py training-curve plot
+#   experiments/ollama_prototype/   (also needs a local Ollama server)
+#
+# The GPU stages (teacher distillation, LoRA training, matrix evaluation)
+# need the pinned stack in requirements-gpu.txt instead.
+
+pandas>=2.0,<3
+pyarrow>=14            # parquet engine for pandas
+beautifulsoup4>=4.12   # HTML email parsing in preprocess
+matplotlib>=3.7        # training-curve plot

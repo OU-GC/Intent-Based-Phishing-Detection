@@ -1,0 +1,25 @@
+# GPU stack for teacher distillation, LoRA fine-tuning, and matrix evaluation:
+#   training/distill_sft.py    teacher distillation -> SFT data (vLLM)
+#   training/train_lora.py     LoRA fine-tuning (transformers Trainer + PEFT)
+#   evaluation/perturb_paraphrase.py   LLM paraphrase attack
+#   evaluation/eval_matrix.py  4-method x 5-testset evaluation
+#
+# Linux + NVIDIA CUDA 12.4 only - vLLM is not published for Windows/macOS.
+# Install torch from the matching CUDA wheel index first, then this file:
+#   pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu124
+#   pip install -r requirements-gpu.txt
+#
+# These are the exact versions used to produce the released results; they
+# coexist in one environment. TRL is intentionally omitted: it requires
+# transformers>=4.49, which conflicts with vLLM 0.7.3 (transformers 4.48.x),
+# so training uses transformers.Trainer + PEFT directly.
+
+-r requirements.txt
+
+torch==2.5.1
+vllm==0.7.3
+transformers==4.48.3
+tokenizers==0.21.0
+peft==0.19.1
+accelerate==1.0.1
+datasets>=2.19,<3.3

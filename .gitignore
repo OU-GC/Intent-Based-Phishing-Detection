@@ -7,7 +7,7 @@ __pycache__/
 *.jsonl
 
 # Model weights & training state — too large for GitHub (adapter ~168 MB, optimizer ~336 MB)
-workspace/W15/phase_c/lora_out/checkpoints/
+training/lora_out/checkpoints/
 *.safetensors
 *.pt
 *.pth

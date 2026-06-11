@@ -1,7 +1,5 @@
 # Intent-Based Phishing Detection with Hybrid Architecture and Robustness Evaluation
 
-Term project for **LLM Applications in Cybersecurity** (NDHU CSIE, Spring 2026).
-
 A proof-of-concept phishing email detector built as a **three-layer hybrid pipeline**: a
 deterministic regex pre-filter (Layer 1) feeds an LLM intent analyzer (Layer 2, Llama 3.1 8B
 Instruct), whose schema-valid JSON verdict is assembled into a final classification with
